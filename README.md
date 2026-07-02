@@ -1,2 +1,2 @@
 # leetcode-solutions
-My LeetCode solutions with daily problem-solving in C++.
+My LeetCode solutions with daily problem-solving in Java.
